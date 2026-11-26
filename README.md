@@ -66,20 +66,36 @@
 
 ToadTec provides a free IBAN validation service and API, allowing developers to verify IBAN formats, check digits, and retrieve bank details for over 115 formats across 40 countries. The platform offers both online checking and API access with 10 free requests daily, plus paid plans for higher volume. Features include IBAN generation, bank directory lookup, and integration guides for various programming environments.
 
-**Areas:** Company · Finance · Payments · Validation · API
+**Areas:** Company · Finance · Payments · Validation · IBAN
 
 ## ToadTec on APIs.io
 
 Everything profiled for ToadTec is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/iban-test/](https://apis.io/providers/iban-test/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (6)
 
 - [IBAN Validation API](https://apis.io/apis/iban-test/iban-validation-api/) — IBAN Validation API provides endpoints to validate IBAN numbers, retrieve bank details, and generate test IBANs.
-- [ToadTec API](https://apis.io/apis/iban-test/iban-test-api/) — ToadTec API as documented publicly: 10 operations. Contract generated from the documentation by API Evangelist (2026-10-18); not the provider's own document.
+- [ToadTec Bank Account API](https://apis.io/apis/iban-test/iban-test-bank-account-api/) — The Bank Account API from ToadTec — 1 operation(s) for bank account.
+- [ToadTec Bic API](https://apis.io/apis/iban-test/iban-test-bic-api/) — The Bic API from ToadTec — 1 operation(s) for bic.
+- [ToadTec Generation API](https://apis.io/apis/iban-test/iban-test-generation-api/) — Generate IBANs from bank account data.
+- [ToadTec Iban API](https://apis.io/apis/iban-test/iban-test-iban-api/) — The Iban API from ToadTec — 6 operation(s) for iban.
+- [ToadTec Validation API](https://apis.io/apis/iban-test/iban-test-validation-api/) — Validate IBANs, BICs and bank account data.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [iban-test-mcp.yml](https://apis.io/servers/iban-test/iban-test-mcp-yml/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ToadTec Agentic Access](https://apis.io/agentic-access/iban-test/iban-test-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -108,8 +124,8 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Iban Test Authentication](https://apis.io/security/iban-test/iban-test-authentication/)
-- [Iban Test Domain Security](https://apis.io/security/iban-test/iban-test-domain-security/)
+- [ToadTec Authentication](https://apis.io/security/iban-test/iban-test-authentication/)
+- [ToadTec Domain Security](https://apis.io/security/iban-test/iban-test-domain-security/)
 
 ## Where to find this API
 
@@ -128,25 +144,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.1** — developing · rubric 0.24.0 · scored 2026-10-18
+**Kin Score 32.0** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 51.9 |
-| Contract governance | 79.1 |
+| Discoverability | 48.2 |
+| Contract quality | 22.8 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 47.6 |
 | Access clarity | 44.7 |
 
-**Agent readiness 24.7** — agent-aware
+**Agent readiness 21.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -162,6 +178,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
 
 **Regulatory alignment 22.3** — Payments
 
